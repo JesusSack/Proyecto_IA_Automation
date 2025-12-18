@@ -1,0 +1,7 @@
+credenciales_google.json
+.env
+ Entornos Virtuales
+venv/
+__pycache__/
+*.pyc
+.DS_Store
