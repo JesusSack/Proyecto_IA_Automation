@@ -118,7 +118,7 @@ def analizar_audio_video(archivo_path):
         texto_extraido = transcripcion.text
         print(f"   📝 Transcripción: {texto_extraido[:50]}...")
         
-        # 2. Analizar ese texto con tu función de siempre
+        # 2. Analizar ese texto con función de siempre
         return analizar_con_ia(texto_extraido)
         
     except Exception as e:
